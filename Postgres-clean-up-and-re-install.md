@@ -34,3 +34,14 @@ The config for the cluster: All clusters will have their own config folder in `/
     b> sudo service postgresql start    // start server
     
     c> sudo service postgresql status   //double check status is 'online' now
+
+    d> sudo -u postgres psql            //start the server
+
+## Several simple command
+
+	\c database_name # switch to a database
+	\dt # check data set
+	\l # check data base
+	\du # check user
+
+as for create a new user, you can refer to this [link](https://medium.com/coding-blocks/creating-user-database-and-adding-access-on-postgresql-8bfcd2f4a91e)
