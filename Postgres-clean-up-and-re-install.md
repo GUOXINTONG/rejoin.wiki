@@ -44,4 +44,4 @@ The config for the cluster: All clusters will have their own config folder in `/
 	\l # check data base
 	\du # check user
 
-as for create a new user, you can refer to this [link](https://medium.com/coding-blocks/creating-user-database-and-adding-access-on-postgresql-8bfcd2f4a91e)
+To create a new user(for yourself), you can refer to this [link](https://medium.com/coding-blocks/creating-user-database-and-adding-access-on-postgresql-8bfcd2f4a91e)
